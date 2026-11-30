@@ -17,7 +17,7 @@ if __name__ == "__main__":
     app.run(host="0.0.0.0", port="port")
 
 # - Can I run my other pages (like Exercise 2 and 3) directly through the same render?
-# - Should I?
+# - Should I? yes exercises can be combined to flask app, mini-projects as their own
 # - The POST method (353)
 # - Running miniproject (same render or different, and cloudflare)
 # - Excessive runtime Render 353
