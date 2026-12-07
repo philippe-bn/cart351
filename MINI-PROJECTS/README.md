@@ -1,3 +1,3 @@
-# CART-351-SAMPLE-REPO
-PLACE FOR MINI-PROJECTS
+# Mini-Projects
+This is where I store my mini-projects.
 
